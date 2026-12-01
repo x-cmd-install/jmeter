@@ -14,25 +14,25 @@ x install jmeter
 
 ## Code insight
 
-Total: **247,370** lines of code across **1841** files in the top 5 languages.
+Total: **247,285** lines of code across **1839** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 154,143 | 68,787 | 30,721 | 1419 |
-| Xml | 39,389 | 1,590 | 1,792 | 108 |
+| Java | 154,217 | 68,795 | 30,728 | 1419 |
+| Xml | 39,224 | 1,558 | 1,776 | 106 |
 | JavaScript | 16,676 | 4,043 | 4,142 | 36 |
-| Kotlin | 14,194 | 6,034 | 2,435 | 264 |
+| Kotlin | 14,187 | 6,036 | 2,435 | 264 |
 | Svg | 10,218 | 11 | 20 | 14 |
 
 ## OpenSSF Scorecard
 
-Overall score: **5.3 / 10**
+Overall score: **5.8 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (2/10) — Found 8/28 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,35 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `rel/v5.6.3` (2024-01-09)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 9,618 · **Forks**: 2,311 · **Open issues**: 5,444 · **Contributors**: 96
+- **Stars**: 9,618 · **Forks**: 2,311 · **Open issues**: 5,446 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 571 · **Open PRs**: 113 · **Closed issues**: 4567 · **Open issues**: 877 · **Commits**: 18633
+- **Releases**: 10 · **Merged PRs**: 577 · **Open PRs**: 115 · **Closed issues**: 4569 · **Open issues**: 877 · **Commits**: 18640
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 19 | 15 | 1 | 1 | 20 |
-| last60d | 2026-10-01 | 0 | 25 | 30 | 1 | 2 | 34 |
-| 90d | 2026-09-01 | 0 | 37 | 41 | 1 | 3 | 78 |
-| last180d | 2026-06-03 | 0 | 52 | 56 | 5 | 13 | 94 |
-| 360d | 2025-12-05 | 0 | 102 | 64 | 14 | 23 | 162 |
-| last720d | 2024-12-10 | 0 | 227 | 78 | 42 | 73 | 346 |
-
-## Distribution status
-
-Reported by **26** distros on [repology.org](https://repology.org/project/jmeter). **13** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `5.6.3` | ✅ latest |
-| Nix unstable | `5.6.3` | ✅ latest |
+| 30d | 2026-11-01 | 0 | 24 | 18 | 1 | 3 | 29 |
+| last60d | 2026-10-02 | 0 | 30 | 33 | 1 | 4 | 43 |
+| 90d | 2026-09-02 | 0 | 42 | 44 | 1 | 5 | 87 |
+| last180d | 2026-06-04 | 0 | 58 | 58 | 5 | 15 | 103 |
+| 360d | 2025-12-06 | 0 | 108 | 66 | 14 | 25 | 171 |
+| last720d | 2024-12-11 | 0 | 233 | 79 | 42 | 75 | 353 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for jmeter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:59:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:51:44Z._
