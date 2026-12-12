@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,628 · **Forks**: 2,315 · **Open issues**: 5,447 · **Contributors**: 99
+- **Stars**: 9,629 · **Forks**: 2,315 · **Open issues**: 5,447 · **Contributors**: 99
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 622 · **Open PRs**: 124 · **Closed issues**: 4582 · **Open issues**: 865 · **Commits**: 18698
+- **Releases**: 10 · **Merged PRs**: 622 · **Open PRs**: 126 · **Closed issues**: 4582 · **Open issues**: 865 · **Commits**: 18698
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 69 | 27 | 2 | 2 | 87 |
-| last60d | 2026-10-12 | 0 | 76 | 42 | 2 | 4 | 101 |
-| 90d | 2026-09-12 | 0 | 86 | 53 | 2 | 5 | 144 |
-| last180d | 2026-06-14 | 0 | 103 | 67 | 6 | 15 | 161 |
-| 360d | 2025-12-16 | 0 | 153 | 75 | 15 | 25 | 229 |
-| last720d | 2024-12-21 | 0 | 278 | 88 | 45 | 68 | 411 |
+| 30d | 2026-11-12 | 0 | 68 | 29 | 2 | 2 | 87 |
+| last60d | 2026-10-13 | 0 | 76 | 44 | 2 | 4 | 101 |
+| 90d | 2026-09-13 | 0 | 86 | 55 | 2 | 5 | 144 |
+| last180d | 2026-06-15 | 0 | 103 | 69 | 6 | 15 | 161 |
+| 360d | 2025-12-17 | 0 | 153 | 77 | 15 | 25 | 229 |
+| last720d | 2024-12-22 | 0 | 278 | 90 | 45 | 68 | 411 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jmeter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:52:32Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:41:50Z._
