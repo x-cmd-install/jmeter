@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 68 | 29 | 2 | 3 | 89 |
-| last60d | 2026-10-17 | 0 | 77 | 46 | 2 | 5 | 103 |
-| 90d | 2026-09-17 | 0 | 87 | 57 | 2 | 6 | 146 |
-| last180d | 2026-06-19 | 0 | 105 | 71 | 6 | 16 | 163 |
-| 360d | 2025-12-21 | 0 | 155 | 79 | 16 | 25 | 230 |
-| last720d | 2024-12-26 | 0 | 280 | 92 | 45 | 66 | 413 |
+| 30d | 2026-11-17 | 0 | 68 | 29 | 2 | 3 | 89 |
+| last60d | 2026-10-18 | 0 | 77 | 46 | 2 | 5 | 103 |
+| 90d | 2026-09-18 | 0 | 87 | 57 | 2 | 6 | 146 |
+| last180d | 2026-06-20 | 0 | 105 | 71 | 6 | 16 | 163 |
+| 360d | 2025-12-22 | 0 | 153 | 79 | 16 | 25 | 230 |
+| last720d | 2024-12-27 | 0 | 280 | 92 | 45 | 66 | 413 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jmeter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:29:15Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:53:05Z._
