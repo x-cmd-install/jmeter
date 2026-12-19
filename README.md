@@ -14,14 +14,14 @@ x install jmeter
 
 ## Code insight
 
-Total: **248,265** lines of code across **1842** files in the top 5 languages.
+Total: **248,599** lines of code across **1844** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 154,860 | 68,927 | 30,815 | 1421 |
-| Xml | 39,492 | 1,578 | 1,791 | 107 |
+| Java | 155,131 | 68,959 | 30,860 | 1423 |
+| Xml | 39,497 | 1,578 | 1,792 | 107 |
 | JavaScript | 16,676 | 4,043 | 4,142 | 36 |
-| Kotlin | 14,259 | 6,043 | 2,444 | 264 |
+| Kotlin | 14,317 | 6,043 | 2,454 | 264 |
 | Svg | 10,218 | 11 | 20 | 14 |
 
 ## OpenSSF Scorecard
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `rel/v5.6.3` (2024-01-09)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 9,629 · **Forks**: 2,316 · **Open issues**: 5,448 · **Contributors**: 100
+- **Stars**: 9,631 · **Forks**: 2,316 · **Open issues**: 5,448 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 624 · **Open PRs**: 128 · **Closed issues**: 4582 · **Open issues**: 866 · **Commits**: 18700
+- **Releases**: 10 · **Merged PRs**: 626 · **Open PRs**: 126 · **Closed issues**: 4584 · **Open issues**: 864 · **Commits**: 18703
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 68 | 29 | 2 | 3 | 89 |
-| last60d | 2026-10-19 | 0 | 74 | 46 | 2 | 5 | 103 |
-| 90d | 2026-09-19 | 0 | 87 | 57 | 2 | 6 | 146 |
-| last180d | 2026-06-21 | 0 | 105 | 71 | 6 | 16 | 163 |
-| 360d | 2025-12-23 | 0 | 153 | 79 | 16 | 25 | 230 |
-| last720d | 2024-12-28 | 0 | 280 | 92 | 45 | 66 | 413 |
+| 30d | 2026-11-19 | 0 | 70 | 26 | 2 | 3 | 92 |
+| last60d | 2026-10-20 | 0 | 76 | 44 | 2 | 5 | 106 |
+| 90d | 2026-09-20 | 0 | 89 | 55 | 2 | 6 | 149 |
+| last180d | 2026-06-22 | 0 | 107 | 69 | 6 | 16 | 166 |
+| 360d | 2025-12-24 | 0 | 155 | 77 | 16 | 25 | 233 |
+| last720d | 2024-12-29 | 0 | 282 | 90 | 45 | 66 | 416 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for jmeter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:01:44Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:57:35Z._
