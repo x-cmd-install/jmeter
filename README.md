@@ -47,31 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,634 · **Forks**: 2,317 · **Open issues**: 5,448 · **Contributors**: 100
+- **Stars**: 9,635 · **Forks**: 2,318 · **Open issues**: 5,448 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 627 · **Open PRs**: 126 · **Closed issues**: 4585 · **Open issues**: 863 · **Commits**: 18704
+- **Releases**: 10 · **Merged PRs**: 627 · **Open PRs**: 127 · **Closed issues**: 4585 · **Open issues**: 863 · **Commits**: 18704
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 71 | 24 | 3 | 2 | 90 |
-| last60d | 2026-10-22 | 0 | 77 | 44 | 3 | 3 | 103 |
-| 90d | 2026-09-22 | 0 | 89 | 52 | 3 | 4 | 150 |
-| last180d | 2026-06-24 | 0 | 108 | 69 | 6 | 15 | 161 |
-| 360d | 2025-12-26 | 0 | 156 | 77 | 16 | 24 | 232 |
-| last720d | 2024-12-31 | 0 | 283 | 90 | 46 | 65 | 417 |
-
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/jmeter). **14** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `5.6.3` | ✅ latest |
-| Nix unstable | `5.6.3` | ✅ latest |
+| 30d | 2026-11-22 | 0 | 69 | 25 | 3 | 2 | 90 |
+| last60d | 2026-10-23 | 0 | 76 | 45 | 3 | 3 | 103 |
+| 90d | 2026-09-23 | 0 | 89 | 53 | 3 | 4 | 150 |
+| last180d | 2026-06-25 | 0 | 105 | 70 | 6 | 14 | 161 |
+| 360d | 2025-12-27 | 0 | 156 | 78 | 16 | 24 | 232 |
+| last720d | 2025-01-01 | 0 | 283 | 91 | 44 | 65 | 417 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for jmeter lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:21Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:58Z._
