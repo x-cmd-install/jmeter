@@ -137,39 +137,19 @@
   status: newest
   licenses:
     - Apache-2.0
-- repo: wikidata
-  srcname: Q616885
-  visiblename: Apache JMeter
+- repo: vaur
+  srcname: jmeter
+  binname: jmeter
+  visiblename: jmeter
   version: 5.6.3
-  origversion: null
+  origversion: 5.6.3-4
   status: newest
-  summary: free performance testing software
+  summary: Java application designed to load test functional behavior and measure performance
+  maintainers:
+    - witko@aur
+    - stick@aur
   licenses:
-    - Apache License 2.0
-- repo: npackd_stable
-  srcname: org.apache.jakarta.JMeter
-  binname: org.apache.jakarta.JMeter
-  visiblename: JMeter
-  version: "2.12"
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.jakarta.JMeter
-  binname: org.apache.jakarta.JMeter
-  visiblename: JMeter
-  version: "2.11"
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
+    - Apache
 - repo: npackd_stable
   srcname: org.apache.jakarta.JMeter
   binname: org.apache.jakarta.JMeter
@@ -247,6 +227,30 @@
   binname: org.apache.jakarta.JMeter
   visiblename: JMeter
   version: "2.9"
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.jakarta.JMeter
+  binname: org.apache.jakarta.JMeter
+  visiblename: JMeter
+  version: "2.11"
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.jakarta.JMeter
+  binname: org.apache.jakarta.JMeter
+  visiblename: JMeter
+  version: "2.12"
   origversion: null
   status: legacy
   licenses:
