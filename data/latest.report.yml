@@ -7,7 +7,7 @@ about:
   latestVersion: "rel/v5.6.3"
   latestRelease: "rel/v5.6.3"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:30:37Z
+  collectedAt: 2027-01-02T05:51:19Z
 timeline:
   created: 2010-05-26
   lastCommit: 2026-12-24
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2024-01-09
   lastPrerelease: 
 popularity:
-  star: 9649
+  star: 9650
   watcher: 308
-  fork: 2330
+  fork: 2332
   release: 10
   contributor: 100
-  pullRequest: 1517
+  pullRequest: 1520
   issue: 5463
 language:
   Java: 9569847
@@ -36,63 +36,63 @@ language:
 totalBytes: 10544471
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 48
-    openPR: 32
+    mergedPR: 36
+    openPR: 35
     closedIssue: 2
     openIssue: 15
     commit: 53
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 83
-    openPR: 48
+    openPR: 51
     closedIssue: 3
     openIssue: 18
     commit: 100
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 89
-    openPR: 63
+    openPR: 66
     closedIssue: 3
     openIssue: 19
     commit: 111
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 114
-    openPR: 87
-    closedIssue: 6
+    openPR: 90
+    closedIssue: 5
     openIssue: 29
     commit: 165
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 162
-    openPR: 95
+    openPR: 98
     closedIssue: 16
     openIssue: 39
     commit: 236
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 293
-    openPR: 107
+    openPR: 110
     closedIssue: 39
     openIssue: 79
     commit: 420
 total:
   release: 10
   mergedPR: 637
-  openPR: 144
+  openPR: 147
   closedIssue: 4585
   openIssue: 878
   commit: 18707
 ---
 path: /home/runner/.x-repo/github.com/apache/jmeter
-collectedAt: 2027-01-01T06:31:00Z
+collectedAt: 2027-01-02T05:51:33Z
 loc:
   Java:
     code: 155282
